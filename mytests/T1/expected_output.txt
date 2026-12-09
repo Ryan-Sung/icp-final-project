@@ -1,0 +1,23 @@
+OK IMPORT 2
+QUERY X1   Spaced Name   price=none stock=3
+  #1 qty=3 cost=10
+QUERY X2     price=none stock=2
+  #2 qty=2 cost=5
+OK PRICE X1 20
+OK CART C
+OK ADD C X1 3
+RECEIPT C
+  X1 x3 @20 = 60
+TOTAL 60
+COST 30
+GIFT none
+PROFIT 30
+OK SAVE
+OK LOAD
+OK IMPORT 2
+QUERY X1   Spaced Name   price=20 stock=3
+  #3 qty=3 cost=10
+QUERY X2     price=none stock=4
+  #2 qty=2 cost=5
+  #4 qty=2 cost=5
+BYE
