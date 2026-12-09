@@ -1,0 +1,14 @@
+# Course-provided files (not part of the submission)
+assignment.pdf
+checker.c
+report_template.md
+README.md
+tests/
+
+# Build and checker output
+inventory
+inventory.exe
+checker
+checker.exe
+runs/
+*.o
