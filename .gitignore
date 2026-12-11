@@ -12,3 +12,7 @@ checker
 checker.exe
 runs/
 *.o
+
+# Report source (only report.pdf is submitted)
+report.md
+figures/
